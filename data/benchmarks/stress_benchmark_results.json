@@ -1,0 +1,222 @@
+{
+  "benchmark_timestamp": "2026-10-11T14:10:41.315792+00:00",
+  "total_scenarios": 20,
+  "total_cargo_evaluated_kg": 60252.2,
+  "total_greedy_diverted_kg": 37873.5,
+  "total_global_diverted_kg": 37649.8,
+  "global_lift_kg": -223.7,
+  "global_lift_percentage": -0.59,
+  "global_wins": 1,
+  "ties": 18,
+  "greedy_wins": 1,
+  "win_rate_global_pct": 5.0,
+  "tie_rate_pct": 90.0,
+  "avg_greedy_decision_time_ms": 43.78,
+  "avg_global_decision_time_ms": 65.67,
+  "energy_viability_policy_violations": 0,
+  "illustrative_emissions_avoided_kg_co2e": 90359.5,
+  "scenarios": [
+    {
+      "scenario_id": "scenario_001",
+      "incident_count": 2,
+      "receiver_count": 6,
+      "total_cargo_kg": 1500.1,
+      "greedy_diverted_kg": 1500.1,
+      "global_diverted_kg": 1500.1,
+      "outcome": "TIE",
+      "decision_time_ms": 99.87
+    },
+    {
+      "scenario_id": "scenario_002",
+      "incident_count": 3,
+      "receiver_count": 2,
+      "total_cargo_kg": 4236.2,
+      "greedy_diverted_kg": 1376.2,
+      "global_diverted_kg": 1376.2,
+      "outcome": "TIE",
+      "decision_time_ms": 63.39
+    },
+    {
+      "scenario_id": "scenario_003",
+      "incident_count": 5,
+      "receiver_count": 2,
+      "total_cargo_kg": 5640.0,
+      "greedy_diverted_kg": 4205.6,
+      "global_diverted_kg": 4209.9,
+      "outcome": "GLOBAL_WIN",
+      "decision_time_ms": 68.91
+    },
+    {
+      "scenario_id": "scenario_004",
+      "incident_count": 2,
+      "receiver_count": 6,
+      "total_cargo_kg": 1954.5,
+      "greedy_diverted_kg": 1954.5,
+      "global_diverted_kg": 1954.5,
+      "outcome": "TIE",
+      "decision_time_ms": 76.24
+    },
+    {
+      "scenario_id": "scenario_005",
+      "incident_count": 1,
+      "receiver_count": 6,
+      "total_cargo_kg": 203.6,
+      "greedy_diverted_kg": 0,
+      "global_diverted_kg": 0,
+      "outcome": "TIE",
+      "decision_time_ms": 78.14
+    },
+    {
+      "scenario_id": "scenario_006",
+      "incident_count": 5,
+      "receiver_count": 5,
+      "total_cargo_kg": 4084.3,
+      "greedy_diverted_kg": 3357.7,
+      "global_diverted_kg": 3357.7,
+      "outcome": "TIE",
+      "decision_time_ms": 227.75
+    },
+    {
+      "scenario_id": "scenario_007",
+      "incident_count": 5,
+      "receiver_count": 6,
+      "total_cargo_kg": 3427.1,
+      "greedy_diverted_kg": 2234.4,
+      "global_diverted_kg": 2234.4,
+      "outcome": "TIE",
+      "decision_time_ms": 272.36
+    },
+    {
+      "scenario_id": "scenario_008",
+      "incident_count": 3,
+      "receiver_count": 4,
+      "total_cargo_kg": 4254.6,
+      "greedy_diverted_kg": 1581.2,
+      "global_diverted_kg": 1581.2,
+      "outcome": "TIE",
+      "decision_time_ms": 103.3
+    },
+    {
+      "scenario_id": "scenario_009",
+      "incident_count": 3,
+      "receiver_count": 2,
+      "total_cargo_kg": 1548.1,
+      "greedy_diverted_kg": 545.4,
+      "global_diverted_kg": 545.4,
+      "outcome": "TIE",
+      "decision_time_ms": 77.14
+    },
+    {
+      "scenario_id": "scenario_010",
+      "incident_count": 5,
+      "receiver_count": 4,
+      "total_cargo_kg": 3968.5,
+      "greedy_diverted_kg": 3301.6,
+      "global_diverted_kg": 3301.6,
+      "outcome": "TIE",
+      "decision_time_ms": 161.01
+    },
+    {
+      "scenario_id": "scenario_011",
+      "incident_count": 3,
+      "receiver_count": 2,
+      "total_cargo_kg": 3172.4,
+      "greedy_diverted_kg": 1158.8,
+      "global_diverted_kg": 1158.8,
+      "outcome": "TIE",
+      "decision_time_ms": 46.64
+    },
+    {
+      "scenario_id": "scenario_012",
+      "incident_count": 3,
+      "receiver_count": 4,
+      "total_cargo_kg": 2737.5,
+      "greedy_diverted_kg": 990.3,
+      "global_diverted_kg": 990.3,
+      "outcome": "TIE",
+      "decision_time_ms": 106.54
+    },
+    {
+      "scenario_id": "scenario_013",
+      "incident_count": 3,
+      "receiver_count": 2,
+      "total_cargo_kg": 2694.8,
+      "greedy_diverted_kg": 2694.8,
+      "global_diverted_kg": 2694.8,
+      "outcome": "TIE",
+      "decision_time_ms": 49.62
+    },
+    {
+      "scenario_id": "scenario_014",
+      "incident_count": 5,
+      "receiver_count": 3,
+      "total_cargo_kg": 4310.2,
+      "greedy_diverted_kg": 3333.7,
+      "global_diverted_kg": 3105.7,
+      "outcome": "GREEDY_WIN",
+      "decision_time_ms": 131.31
+    },
+    {
+      "scenario_id": "scenario_015",
+      "incident_count": 2,
+      "receiver_count": 6,
+      "total_cargo_kg": 1427.7,
+      "greedy_diverted_kg": 1427.7,
+      "global_diverted_kg": 1427.7,
+      "outcome": "TIE",
+      "decision_time_ms": 87.42
+    },
+    {
+      "scenario_id": "scenario_016",
+      "incident_count": 4,
+      "receiver_count": 3,
+      "total_cargo_kg": 2827.9,
+      "greedy_diverted_kg": 2481.2,
+      "global_diverted_kg": 2481.2,
+      "outcome": "TIE",
+      "decision_time_ms": 76.91
+    },
+    {
+      "scenario_id": "scenario_017",
+      "incident_count": 3,
+      "receiver_count": 3,
+      "total_cargo_kg": 2289.0,
+      "greedy_diverted_kg": 1402.4,
+      "global_diverted_kg": 1402.4,
+      "outcome": "TIE",
+      "decision_time_ms": 88.55
+    },
+    {
+      "scenario_id": "scenario_018",
+      "incident_count": 4,
+      "receiver_count": 6,
+      "total_cargo_kg": 4336.1,
+      "greedy_diverted_kg": 1277.6,
+      "global_diverted_kg": 1277.6,
+      "outcome": "TIE",
+      "decision_time_ms": 240.89
+    },
+    {
+      "scenario_id": "scenario_019",
+      "incident_count": 4,
+      "receiver_count": 3,
+      "total_cargo_kg": 4491.4,
+      "greedy_diverted_kg": 3050.3,
+      "global_diverted_kg": 3050.3,
+      "outcome": "TIE",
+      "decision_time_ms": 81.77
+    },
+    {
+      "scenario_id": "scenario_020",
+      "incident_count": 1,
+      "receiver_count": 5,
+      "total_cargo_kg": 1148.2,
+      "greedy_diverted_kg": 0,
+      "global_diverted_kg": 0,
+      "outcome": "TIE",
+      "decision_time_ms": 51.35
+    }
+  ],
+  "suite_name": "baseline",
+  "seed": 1
+}

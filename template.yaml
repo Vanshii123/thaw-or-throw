@@ -1,0 +1,54 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: THAW OR THROW? synthetic demo API on one Lambda and HTTP API.
+
+Parameters:
+  AmplifyUrl:
+    Type: String
+    Default: https://example.invalid
+    Description: Exact HTTPS origin of the Amplify frontend, for example https://main.example.amplifyapp.com
+
+Globals:
+  Function:
+    Runtime: python3.12
+    MemorySize: 512
+    Timeout: 30
+
+Resources:
+  HttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins:
+          - !Ref AmplifyUrl
+        AllowHeaders:
+          - content-type
+          - authorization
+        AllowMethods:
+          - GET
+          - POST
+          - OPTIONS
+
+  ThawOrThrowApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: .
+      Handler: backend.lambda_handler.handler
+      Environment:
+        Variables:
+          APP_ENV: production
+          AWS_INTEGRATIONS_ENABLED: 'false'
+          CORS_ORIGINS: !Ref AmplifyUrl
+          THAW_OR_THROW_EVENT_DB_PATH: /tmp/thaw-or-throw-events.sqlite3
+      Events:
+        Api:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref HttpApi
+            Path: /{proxy+}
+            Method: ANY
+
+Outputs:
+  ApiUrl:
+    Description: HTTP API endpoint URL
+    Value: !Sub https://${HttpApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}

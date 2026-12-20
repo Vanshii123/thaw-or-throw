@@ -1,0 +1,16 @@
+{
+  "event_id": "evt_fix_001",
+  "event_type": "incident.created",
+  "occurred_at": "2024-06-01T12:00:00Z",
+  "schema_version": "1.0.0",
+  "incident_id": "inc_fix_001",
+  "correlation_id": "corr_fix_001",
+  "idempotency_key": "ikey_fix_001",
+  "sequence_number": null,
+  "incident_type": "REEFER_UNIT_FAILURE",
+  "status": "OPEN",
+  "location_id": "truck_09",
+  "location_name": "Delivery Truck 09",
+  "reported_by": "operator_01",
+  "notes": null
+}

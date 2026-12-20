@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Environment
+.env
+!.env.example
+
+# Node / Frontend
+node_modules/
+dist/
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Infrastructure secrets & CDK artifacts
+*.tfvars
+*.tfstate
+*.tfstate.backup
+.terraform/
+cdk.out/
+.cdk.staging/
+cdk.context.json
+infrastructure/layers/
+
+/frontend/amplify-dist-preflight.zip
+/frontend/amplify-dist-release-candidate.zip
+
+/frontend/amplify-dist-preflight.zip
+/frontend/amplify-dist-release-candidate.zip
