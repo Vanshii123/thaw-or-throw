@@ -6,6 +6,8 @@ THAW OR THROW? is a local cold-chain incident investigation and recovery-coordin
 
 This is a **synthetic demonstration**, not a production service. It does not connect to live facilities, confirm product safety, or determine final disposition of food or medicine.
 
+**Deployed on AWS: https://staging.d47jn2b9d4qrw.amplifyapp.com/**
+
 ## Problem and differentiators
 
 Cold-chain power failures can coincide with gaps in temperature records. Treating an estimate as a sensor reading or treating missing data as proof of safety can mislead an operational review. This prototype keeps observed readings, interpolated estimates, and unbounded missing intervals distinct.
@@ -126,5 +128,4 @@ flowchart LR
   Lambda --> Temp["SQLite in /tmp<br/>ephemeral"]
 ```
 
-**Deployed on AWS: https://staging.d47jn2b9d4qrw.amplifyapp.com/**
-
+Attribution: THAW OR THROW? is built on top of the open-source ColdRescue project by sanjay-gttop
