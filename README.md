@@ -8,7 +8,7 @@ This is a **synthetic demonstration**, not a production service. It does not con
 
 ## Problem and differentiators
 
-Cold-chain power failures can coincide with gaps in temperature records. Treating an estimate as a sensor reading—or treating missing data as proof of safety—can mislead an operational review. This prototype keeps observed readings, interpolated estimates, and unbounded missing intervals distinct.
+Cold-chain power failures can coincide with gaps in temperature records. Treating an estimate as a sensor reading or treating missing data as proof of safety can mislead an operational review. This prototype keeps observed readings, interpolated estimates, and unbounded missing intervals distinct.
 
 - Reconstruction interpolates only when actual readings bound a gap within the **30-minute telemetry interpolation cap**.
 - Wider or unbounded gaps remain missing and carry uncertainty into the exposure range.
@@ -128,4 +128,3 @@ flowchart LR
 
 **Deployed on AWS: https://staging.d47jn2b9d4qrw.amplifyapp.com/**
 
-oundations.
